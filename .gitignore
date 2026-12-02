@@ -12,3 +12,35 @@ Saved
 *.suo
 *.xcodeproj
 *.xcworkspace
+# Unreal Engine generated & temporary folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+FileOpenOrder/
+
+# Plugin binaries & intermediates
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE & Editor files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.opendb
+*.sdf
+*.VC.db
+*.xcodeproj
+*.xcworkspace
+*.code-workspace
+*.user
+*.ncb
+*.db
+*.ilk
+*.exp
+*.lib
+*.pdb
